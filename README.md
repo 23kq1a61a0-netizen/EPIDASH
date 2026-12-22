@@ -102,7 +102,7 @@ android/            Android WebView wrapper for the hosted dashboard
 1. Push this repository to GitHub.
 2. In Render, select **New > Blueprint** and choose the repository.
 3. Render will create `epidash-api` and `epidash` from `render.yaml`.
-4. After deployment, confirm the dashboard URL and update `android/app/src/main/java/com/epidash/app/MainActivity.java` if it differs from `https://epidash.onrender.com`.
+4. After deployment, use `https://epidash-sfhx.onrender.com` as the dashboard URL. The Android wrapper is configured to open this URL.
 
 ## Android APK
 

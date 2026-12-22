@@ -16,4 +16,4 @@ services:
     plan: free
     envVars:
       - key: EPIDASH_API_URL
-        value: https://epidash-api.onrender.com
+        value: https://epidash-api-sfhx.onrender.com
