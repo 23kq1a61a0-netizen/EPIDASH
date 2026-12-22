@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: epidash-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile.backend
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: EPIDASH_DATA_DIR
+        value: /opt/render/project/src/backend/data
+
+  - type: web
+    name: epidash
+    runtime: docker
+    dockerfilePath: ./Dockerfile.frontend
+    plan: free
+    envVars:
+      - key: EPIDASH_API_URL
+        value: https://epidash-api.onrender.com
