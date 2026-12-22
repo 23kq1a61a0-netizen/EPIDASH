@@ -97,6 +97,8 @@ android/            Android WebView wrapper for the hosted dashboard
 
 ## Render deployment
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://dashboard.render.com/blueprint/new?repo=https://github.com/23kq1a61a0-netizen/EPIDASH)
+
 1. Push this repository to GitHub.
 2. In Render, select **New > Blueprint** and choose the repository.
 3. Render will create `epidash-api` and `epidash` from `render.yaml`.
